@@ -9,29 +9,29 @@ Documentation for the Smart Sit-Stand Desk Controller project built with Raspber
 ## 📋 Documentation
 
 ### Hardware
-- **[Hardware Overview](hardware/overview.md)** - Components and pin assignments
-- **[Bill of Materials](hardware/bom.md)** - Electronic components list
+- **[Hardware Overview](Hardware-Overview)** - Components and pin assignments
+- **[Bill of Materials](Bill-of-Materials)** - Electronic components list
 - **[3D Models & CAD Files](https://cad.onshape.com/documents/f9483c31494feda60f507100/w/67832ca84d886d2bfa4006b1/e/62aed646cd76d0a16e7ccfc5?renderMode=0&uiState=68916ac8ffbe3d6103e400d4)** - Open-source CAD models
 
 ### Software  
-- **[System Architecture](software/architecture.md)** - Software design and modules
+- **[System Architecture](Software-Architecture)** - Software design and modules
 
 ### API
-- **[REST API Reference](api/rest-api.md)** - HTTP API documentation
+- **[REST API Reference](REST-API-Reference)** - HTTP API documentation
 
 ### Setup
-- **[Quick Start Guide](setup/quick-start.md)** - Setup instructions
+- **[Quick Start Guide](Quick-Start-Guide)** - Setup instructions
 
 ## 🎯 Quick Navigation
 
 ### For New Users
-1. Check [Hardware Overview](hardware/overview.md) for components
-2. Follow [Quick Start Guide](setup/quick-start.md) for setup
-3. Use [REST API Reference](api/rest-api.md) for control
+1. Check [Hardware Overview](Hardware-Overview) for components
+2. Follow [Quick Start Guide](Quick-Start-Guide) for setup
+3. Use [REST API Reference](REST-API-Reference) for control
 
 ### For Developers
-1. Review [System Architecture](software/architecture.md)
-2. Study [REST API Reference](api/rest-api.md)
+1. Review [System Architecture](Software-Architecture)
+2. Study [REST API Reference](REST-API-Reference)
 
 ## 📋 Project Overview
 

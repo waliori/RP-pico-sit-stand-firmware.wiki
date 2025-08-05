@@ -177,8 +177,8 @@ Before starting your build:
 - **📝 Mechanical Drawings**: Dimensions and tolerances included in CAD
 
 ### 📚 Additional Resources
-- **Schematic Diagrams**: [Circuit Diagrams](circuit-diagrams.md)
-- **Assembly Guide**: [Hardware Assembly](assembly.md)
+- **Schematic Diagrams**: [Circuit Diagrams](Hardware-Overview)
+- **Assembly Guide**: [Hardware Assembly](Quick-Start-Guide)
 - **Build Video**: [🎬 YouTube Documentary](https://www.youtube.com/watch?v=PKzvHBzcGJ4)
 
 ---

@@ -7,7 +7,7 @@ Get your Smart Sit-Stand Desk Controller running with this setup guide.
 ## ⚡ Prerequisites
 
 - ✅ **Raspberry Pi Pico W** with MicroPython firmware installed
-- ✅ **All hardware components** from the [Bill of Materials](../hardware/bom.md)
+- ✅ **All hardware components** from the [Bill of Materials](Bill-of-Materials)
 - ✅ **USB cable** for programming and power
 - ✅ **Computer** with Thonny IDE installed
 
@@ -15,7 +15,7 @@ Get your Smart Sit-Stand Desk Controller running with this setup guide.
 
 ## 🔧 Hardware Assembly
 
-Connect components according to the pin configuration in [Hardware Overview](../hardware/overview.md). 
+Connect components according to the pin configuration in [Hardware Overview](Hardware-Overview). 
 
 **📐 3D Printed Parts**: All enclosures, mounts, and brackets are available in fully open-source CAD format at [OnShape CAD Document](https://cad.onshape.com/documents/f9483c31494feda60f507100/w/67832ca84d886d2bfa4006b1/e/62aed646cd76d0a16e7ccfc5?renderMode=0&uiState=68916ac8ffbe3d6103e400d4).
 
@@ -187,9 +187,9 @@ curl http://<desk-ip>/lock
 
 **Basic Usage**: You're ready to use your smart desk!
 
-**API Integration**: Review [REST API Reference](../api/rest-api.md)
+**API Integration**: Review [REST API Reference](REST-API-Reference)
 
-**Hardware Details**: Check [Hardware Overview](../hardware/overview.md)
+**Hardware Details**: Check [Hardware Overview](Hardware-Overview)
 
 ---
 

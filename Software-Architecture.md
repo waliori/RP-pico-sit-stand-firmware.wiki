@@ -485,4 +485,4 @@ def migrate_config(old_config, old_version):
 
 ---
 
-**Next Steps**: Review [Module Reference](modules.md) for detailed API documentation and [Collision Detection](collision-detection.md) for algorithm implementation details.
+**Next Steps**: Review [Hardware Overview](Hardware-Overview) for detailed hardware information and [Troubleshooting](Troubleshooting) for common issues and solutions.
