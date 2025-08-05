@@ -1,7 +1,7 @@
 # Smart Sit-Stand Desk Controller - Documentation
 
 Documentation for the Smart Sit-Stand Desk Controller project built with Raspberry Pi Pico W and MicroPython.
-
+![The controller!](image.png "Controller")
 🎬 **[Watch the Build Journey](https://www.youtube.com/watch?v=PKzvHBzcGJ4)** - Experience the development adventure and see the finished system in action.
 
 ⚠️ **Project Status**: Advanced collision detection features are currently Work In Progress as part of the [Micropython sit/stand smart table project](https://github.com/users/waliori/projects/1).
