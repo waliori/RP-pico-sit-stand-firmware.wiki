@@ -12,6 +12,9 @@ Documentation for the Smart Sit-Stand Desk Controller project built with Raspber
 - **[Hardware Overview](Hardware-Overview)** - Components and pin assignments
 - **[Bill of Materials](Bill-of-Materials)** - Electronic components list
 - **[3D Models & CAD Files](https://cad.onshape.com/documents/f9483c31494feda60f507100/w/67832ca84d886d2bfa4006b1/e/62aed646cd76d0a16e7ccfc5?renderMode=0&uiState=68916ac8ffbe3d6103e400d4)** - Open-source CAD models
+- **[Wiring Diagram (PDF)](../docs/schematics/wiring-diagram.pdf)** - Complete breadboard-style wiring schematic
+- **[Wiring Diagram (Fritzing)](../docs/schematics/wiring-diagram.fzz)** - Editable Fritzing source file
+![The diagram!](diagram.png "Wiring diagram")
 
 ### Software  
 - **[System Architecture](Software-Architecture)** - Software design and modules
